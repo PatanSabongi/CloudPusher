@@ -1,1 +1,2 @@
 # CloudPusher
+Auto feature updated
